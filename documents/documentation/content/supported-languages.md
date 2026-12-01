@@ -1,6 +1,6 @@
 # Supported Languages
 
-RJ Nexus ships with translation files for **64 languages**. Each language has its own file in the `lang/` folder, named after the language code (for example `lang/de.json`).
+RJ Nexus ships with translation files for **70 languages**. Each language has its own file in the `lang/` folder, named after the language code (for example `lang/de.json`).
 
 The installer has its own translations in `installer/lang/` (for example `installer/lang/de.php`).
 
@@ -20,6 +20,7 @@ If a text is not translated yet in a language, RJ Nexus shows the English text i
 | <img src="https://flagcdn.com/gb-wls.svg" width="28" alt=""> | `cy` | Welsh | Cymraeg | LTR |
 | <img src="https://flagcdn.com/dk.svg" width="28" alt=""> | `da` | Danish | Dansk | LTR |
 | <img src="https://flagcdn.com/de.svg" width="28" alt=""> | `de` | German | Deutsch | LTR |
+| <img src="https://flagcdn.com/ch.svg" width="28" alt=""> | `de_CH` | German (Switzerland) | Deutsch (Schweiz) | LTR |
 | <img src="https://flagcdn.com/gr.svg" width="28" alt=""> | `el` | Greek | Ελληνικά | LTR |
 | <img src="https://flagcdn.com/gb.svg" width="28" alt=""> | `en` | English | English | LTR |
 | <img src="https://flagcdn.com/es.svg" width="28" alt=""> | `es` | Spanish | Español | LTR |
@@ -31,6 +32,7 @@ If a text is not translated yet in a language, RJ Nexus shows the English text i
 | <img src="https://flagcdn.com/ng.svg" width="28" alt=""> | `ha` | Hausa | Hausa | LTR |
 | <img src="https://flagcdn.com/il.svg" width="28" alt=""> | `he` | Hebrew | עברית | RTL |
 | <img src="https://flagcdn.com/in.svg" width="28" alt=""> | `hi` | Hindi | हिन्दी | LTR |
+| <img src="https://flagcdn.com/hr.svg" width="28" alt=""> | `hr` | Croatian | Hrvatski | LTR |
 | <img src="https://flagcdn.com/ht.svg" width="28" alt=""> | `ht` | Haitian Creole | Kreyòl ayisyen | LTR |
 | <img src="https://flagcdn.com/hu.svg" width="28" alt=""> | `hu` | Hungarian | Magyar | LTR |
 | <img src="https://flagcdn.com/am.svg" width="28" alt=""> | `hy` | Armenian | Հայերեն | LTR |
@@ -42,12 +44,15 @@ If a text is not translated yet in a language, RJ Nexus shows the English text i
 | <img src="https://flagcdn.com/kr.svg" width="28" alt=""> | `ko` | Korean | 한국어 | LTR |
 | ❓ | `ku` | Kurdish | Kurdî | LTR or RTL, depends on the variant |
 | <img src="https://flagcdn.com/kg.svg" width="28" alt=""> | `ky` | Kyrgyz | Кыргызча | LTR |
+| <img src="https://flagcdn.com/lt.svg" width="28" alt=""> | `lt` | Lithuanian | Lietuvių | LTR |
 | <img src="https://flagcdn.com/mg.svg" width="28" alt=""> | `mg` | Malagasy | Malagasy | LTR |
 | <img src="https://flagcdn.com/nz.svg" width="28" alt=""> | `mi` | Maori | Te reo Māori | LTR |
 | <img src="https://flagcdn.com/in.svg" width="28" alt=""> | `mr` | Marathi | मराठी | LTR |
 | <img src="https://flagcdn.com/my.svg" width="28" alt=""> | `ms` | Malay | Bahasa Melayu | LTR |
 | <img src="https://flagcdn.com/mm.svg" width="28" alt=""> | `my` | Burmese | မြန်မာဘာသာ | LTR |
+| <img src="https://flagcdn.com/np.svg" width="28" alt=""> | `ne` | Nepali | नेपाली | LTR |
 | <img src="https://flagcdn.com/nl.svg" width="28" alt=""> | `nl` | Dutch | Nederlands | LTR |
+| <img src="https://flagcdn.com/be.svg" width="28" alt=""> | `nl_BE` | Dutch (Belgium) | Nederlands (België) | LTR |
 | <img src="https://flagcdn.com/no.svg" width="28" alt=""> | `no` | Norwegian | Norsk | LTR |
 | <img src="https://flagcdn.com/in.svg" width="28" alt=""> | `pa` | Punjabi | ਪੰਜਾਬੀ | LTR |
 | <img src="https://flagcdn.com/pl.svg" width="28" alt=""> | `pl` | Polish | Polski | LTR |
@@ -58,6 +63,7 @@ If a text is not translated yet in a language, RJ Nexus shows the English text i
 | <img src="https://flagcdn.com/ro.svg" width="28" alt=""> | `ro` | Romanian | Română | LTR |
 | <img src="https://flagcdn.com/ru.svg" width="28" alt=""> | `ru` | Russian | Русский | LTR |
 | <img src="https://flagcdn.com/rw.svg" width="28" alt=""> | `rw` | Kinyarwanda | Ikinyarwanda | LTR |
+| <img src="https://flagcdn.com/lk.svg" width="28" alt=""> | `si` | Sinhala | සිංහල | LTR |
 | <img src="https://flagcdn.com/ws.svg" width="28" alt=""> | `sm` | Samoan | Gagana Sāmoa | LTR |
 | <img src="https://flagcdn.com/rs.svg" width="28" alt=""> | `sr` | Serbian | Српски / Srpski | LTR |
 | <img src="https://flagcdn.com/se.svg" width="28" alt=""> | `sv` | Swedish | Svenska | LTR |
@@ -82,8 +88,8 @@ Arabic (`ar`), Persian (`fa`), Hebrew (`he`), Pashto (`ps`) and Urdu (`ur`) are 
 ## Language codes
 
 - Codes follow the two-letter ISO 639-1 standard (`de`, `fr`, `tr`).
-- Regional variants use an underscore: `pt_BR` and `zh_TW`.
-- The file name must match the code exactly, in the same letter case. `pt_BR.json` works, but `pt_br.json` may not work on case-sensitive servers.
+- Regional variants use an underscore: `de_CH`, `nl_BE`, `pt_BR` and `zh_TW`.
+- The file name must match the code exactly, in the same letter case. `pt_BR.json` works, but `pt_br.json` may not work on case-sensitive servers. The same applies to `de_CH.json` and `nl_BE.json`.
 
 ## Flags
 
