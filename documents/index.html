@@ -3,7 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RJ Nexus Documentation</title>
+
+<!-- ===== SEO / META ===== -->
+<title>RJ Nexus Documentation | Guides for the Laravel CMS</title>
+<meta name="description" content="Official RJ Nexus documentation: installation, AI setup, Auto SEO, caching, translations, RJBuilder, widgets, plugins and theme development for the Laravel CMS.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="RJ Nexus">
+<meta name="application-name" content="RJ Nexus Documentation">
+<meta name="theme-color" content="#050505">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://rj-nexus.github.io/documents/">
+<!-- Google Search Console: paste your verification tag here after you add the site
+<meta name="google-site-verification" content="YOUR_CODE">
+-->
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RJ Nexus Documentation">
+<meta property="og:title" content="RJ Nexus Documentation | Guides for the Laravel CMS">
+<meta property="og:description" content="Official RJ Nexus documentation: installation, AI setup, Auto SEO, caching, translations, RJBuilder, widgets, plugins and theme development for the Laravel CMS.">
+<meta property="og:url" content="https://rj-nexus.github.io/documents/">
+<meta property="og:image" content="https://raw.githubusercontent.com/rj-nexus/rj-nexus.github.io/main/assets/image/screenshot/dashboard.png">
+<meta property="og:image:alt" content="RJ Nexus admin dashboard">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RJ Nexus Documentation | Guides for the Laravel CMS">
+<meta name="twitter:description" content="Official RJ Nexus documentation: installation, AI setup, Auto SEO, caching, translations, RJBuilder, widgets, plugins and theme development for the Laravel CMS.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/rj-nexus/rj-nexus.github.io/main/assets/image/screenshot/dashboard.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://rj-nexus.github.io/documents/#website",
+      "url": "https://rj-nexus.github.io/documents/",
+      "name": "RJ Nexus Documentation",
+      "description": "Official documentation for RJ Nexus, a modern self-hosted CMS built on Laravel 12.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://rjnexus.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://rjnexus.org/#organization",
+      "name": "RJ Nexus",
+      "url": "https://rjnexus.org",
+      "logo": "https://raw.githubusercontent.com/rj-nexus/rj-nexus.github.io/main/assets/favicon/favicon.png",
+      "sameAs": ["https://github.com/rj-nexus", "https://github.com/rj-nexus/rj-nexus"]
+    }
+  ]
+}
+</script>
+<!-- ===== /SEO / META ===== -->
+
 <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/rj-nexus/rj-nexus.github.io/main/assets/favicon/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +77,12 @@ body{background:var(--bg);color:var(--text);font:400 16px/1.7 var(--tx);min-heig
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font:700 16px var(--hd);letter-spacing:.14em}
 .logo img{height:28px;width:auto;display:block}
 .logo span{color:var(--dim);font-weight:500;padding-left:12px;border-left:1px solid var(--line)}
-.home{display:inline-block;margin:18px 0 22px;color:var(--dim);font-size:13px;text-decoration:none;transition:color .2s}
+.top-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:18px 0 22px}
+.home{color:var(--dim);font-size:13px;text-decoration:none;transition:color .2s}
 .home:hover{color:var(--ink)}
+.site-link{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);color:var(--ink);font:500 13px var(--tx);text-decoration:none;transition:border-color .2s,background .2s}
+.site-link:hover{border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.08)}
+.site-link svg{width:11px;height:11px}
 .search{position:relative;margin-bottom:20px}
 .search svg{position:absolute;left:14px;top:13px;width:15px;height:15px;color:var(--dim)}
 .search input{width:100%;padding:11px 14px 11px 38px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink);font:400 14px var(--tx);outline:none;transition:border-color .25s,background .25s}
@@ -80,7 +137,12 @@ mark{background:rgba(255,255,255,.22);color:var(--ink);padding:0 2px;border-radi
 
 <aside class="sidebar">
   <a class="logo" href="../"><img src="https://raw.githubusercontent.com/mr-ruhid/rare-logos-vault/main/logo/cms/rj-nexus/logo_white.png" alt="RJ Nexus"><span>DOC</span></a>
-  <a class="home" href="../index.html">← Back to Home</a>
+  <div class="top-links">
+    <a class="home" href="../index.html">← Back to Home</a>
+    <a class="site-link" href="https://rjnexus.org" target="_blank" rel="noopener" title="Open the official RJ Nexus website">rjnexus.org
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M7 17L17 7M9 7h8v8"/></svg>
+    </a>
+  </div>
   <div class="search">
     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
     <input type="text" id="search-input" placeholder="Search docs..." autocomplete="off" aria-label="Search docs">
@@ -90,7 +152,37 @@ mark{background:rgba(255,255,255,.22);color:var(--ink);padding:0 2px;border-radi
 </aside>
 
 <main class="main">
-  <article class="content-card markdown-body" id="content-area"><p>Loading content...</p></article>
+  <article class="content-card markdown-body" id="content-area"><p>Loading content...</p>
+<noscript>
+<h1>RJ Nexus Documentation</h1>
+<p>Official documentation for RJ Nexus, a modern self-hosted CMS built on Laravel 12. This page needs JavaScript to show the guides here. You can also read every guide on the official website:</p>
+<ul>
+<li><a href="https://rjnexus.org/en/docs/getting-started">Getting Started</a></li>
+<li><a href="https://rjnexus.org/en/docs/installation">Installation</a></li>
+<li><a href="https://rjnexus.org/en/docs/translations">Language Settings, Add Language &amp; Translation</a></li>
+<li><a href="https://rjnexus.org/en/docs/supported-languages">Supported Languages</a></li>
+<li><a href="https://rjnexus.org/en/docs/language-translate">Language Translate (Installer &amp; System JSON)</a></li>
+<li><a href="https://rjnexus.org/en/docs/ai-setup">AI Setup (OpenRouter)</a></li>
+<li><a href="https://rjnexus.org/en/docs/colors">Colors</a></li>
+<li><a href="https://rjnexus.org/en/docs/color-developer">Custom Colors (Developer)</a></li>
+<li><a href="https://rjnexus.org/en/docs/auto-seo">Auto SEO</a></li>
+<li><a href="https://rjnexus.org/en/docs/caching">Caching</a></li>
+<li><a href="https://rjnexus.org/en/docs/notifications">Notifications</a></li>
+<li><a href="https://rjnexus.org/en/docs/manual-update">Manual Update</a></li>
+<li><a href="https://rjnexus.org/en/docs/rj-builder">RJ Builder</a></li>
+<li><a href="https://rjnexus.org/en/docs/text-widget">Text Widget</a></li>
+<li><a href="https://rjnexus.org/en/docs/chinese-festivals">Chinese Festivals Widget</a></li>
+<li><a href="https://rjnexus.org/en/docs/widget-development">Widget Development</a></li>
+<li><a href="https://rjnexus.org/en/docs/plugins">Plugins</a></li>
+<li><a href="https://rjnexus.org/en/docs/theme-development">Theme Development</a></li>
+<li><a href="https://rjnexus.org/en/docs/social-login">Social Login</a></li>
+<li><a href="https://rjnexus.org/en/docs/error-pages">Error Pages</a></li>
+<li><a href="https://rjnexus.org/en/docs/helper-functions">Helper Functions (Developer)</a></li>
+<li><a href="https://rjnexus.org/en/docs/developer-guide">Developer Guide</a></li>
+</ul>
+<p><a href="https://rjnexus.org">Visit rjnexus.org</a></p>
+</noscript>
+  </article>
 </main>
 
 <script>
@@ -101,6 +193,30 @@ const fetchFresh=u=>fetch(cacheBust(u),{cache:'no-store',headers:{'Cache-Control
 const escapeHtml=s=>s?String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'):'';
 function highlightText(text,q){if(!text)return'';let e=escapeHtml(text);if(!q)return e;
  q.toLowerCase().split(/\s+/).filter(t=>t.length>=2).forEach(t=>{e=e.replace(new RegExp('('+escapeHtml(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark>$1</mark>')});return e}
+
+/* ===== page meta: title, description, canonical and social tags follow the open document ===== */
+const SITE_URL='https://rj-nexus.github.io/documents/';
+const DOCS_CANONICAL_BASE='';   /* e.g. 'https://rjnexus.org/en/docs/' tells Google the official site page is the main version of each guide; leave empty to keep this hub as the canonical page */
+const DEFAULT_TITLE='RJ Nexus Documentation | Guides for the Laravel CMS';
+const DEFAULT_DESC='Official RJ Nexus documentation: installation, AI setup, Auto SEO, caching, translations, RJBuilder, widgets, plugins and theme development for the Laravel CMS.';
+function setTag(sel,attr,val){const el=document.querySelector(sel);if(el)el.setAttribute(attr,val)}
+function updateMeta(slug,area){
+ const m=menuItems.find(x=>x.slug===slug);
+ const title=m?m.title+' | RJ Nexus Documentation':DEFAULT_TITLE;
+ const hit=searchData.find(x=>x.slug===slug);
+ const p=area.querySelector('p');
+ let desc=((hit&&hit.excerpt)||(p?p.textContent:'')||DEFAULT_DESC).replace(/\s+/g,' ').trim();
+ if(desc.length>158)desc=desc.slice(0,155).replace(/\s+\S*$/,'')+'...';
+ const url=DOCS_CANONICAL_BASE?DOCS_CANONICAL_BASE+encodeURIComponent(slug):SITE_URL;
+ document.title=title;
+ setTag('meta[name="description"]','content',desc);
+ setTag('link[rel="canonical"]','href',url);
+ setTag('meta[property="og:title"]','content',title);
+ setTag('meta[property="og:description"]','content',desc);
+ setTag('meta[property="og:url"]','content',url);
+ setTag('meta[name="twitter:title"]','content',title);
+ setTag('meta[name="twitter:description"]','content',desc);
+}
 
 async function init(){
  try{
@@ -146,7 +262,7 @@ async function loadContent(slug){
  area.innerHTML=html;
  [...area.children].forEach((c,i)=>c.style.animationDelay=Math.min(i,10)*45+'ms');
  area.classList.remove('out','in');void area.offsetWidth;area.classList.add('in');
- const m=menuItems.find(x=>x.slug===slug);document.title=(m?m.title+' · ':'')+'DOC RJ NEXUS';
+ updateMeta(slug,area);
  if(!firstLoad)scrollTo({top:0,behavior:'smooth'});
  firstLoad=false;pulse=1;
 }
